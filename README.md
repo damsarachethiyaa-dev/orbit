@@ -14,9 +14,9 @@
   <br />
 
   <p>
-    <a href="https://github.com/damsarachethiyaa-dev/orbit/releases/download/v1.0.28/Orbit-Setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD_INSTALLER-.EXE_(V1.0.28)-00e676?style=for-the-badge&logo=windows&logoColor=white&labelColor=23272e" alt="Download Windows Installer" /></a>
+    <a href="https://github.com/damsarachethiyaa-dev/orbit/releases/download/v1.0.35/Orbit-Setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD_INSTALLER-.EXE_(V1.0.35)-00e676?style=for-the-badge&logo=windows&logoColor=white&labelColor=23272e" alt="Download Windows Installer" /></a>
     &nbsp;
-    <a href="https://github.com/damsarachethiyaa-dev/orbit/releases/latest/download/Orbit.apk"><img src="https://img.shields.io/badge/DOWNLOAD_ANDROID-.APK_(V1.0.29)-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=23272e" alt="Download Android APK" /></a>
+    <a href="https://github.com/damsarachethiyaa-dev/orbit/releases/latest/download/Orbit.apk"><img src="https://img.shields.io/badge/DOWNLOAD_ANDROID-.APK_(V1.0.35)-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=23272e" alt="Download Android APK" /></a>
     &nbsp;
     <a href="https://damsarachethiyaa-dev.github.io/orbit/"><img src="https://img.shields.io/badge/LIVE_SHOWCASE-INTERACTIVE_DEMO-7c4dff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=23272e" alt="Live Showcase" /></a>
   </p>
@@ -62,7 +62,8 @@ Explore the full interactive website, live walkthrough player, and the list of s
 - **🎵 MP3 extraction:** One-tap MP3 at the highest variable-bitrate setting, with metadata and album art embedded.
 - **📦 Nothing else to install:** FFmpeg and the download engine come built in. No terminal, no Python, no codec packs.
 - **📥 Parallel Multi-Download Queue:** Run several downloads at once with live speed (MB/s), elapsed time, and ETA countdowns.
-- **📁 Local-First Media Library:** Finished downloads appear with thumbnails. One click to play or show them in Windows Explorer.
+- **📁 One library, one design:** Windows and Android now share the same photo-style library, player, albums and vault.
+- **✨ Ask Orbit:** find old downloads in plain words: "biggest videos", "TikTok videos from November", "on this day". Works without an account or API key, on your own device.
 - **🔒 Private by design:** No sign-ups, no accounts, no telemetry and no ads. Orbit only contacts the sites you download from and GitHub (to check for updates).
 - **🔄 Automatic updates:** Both the Windows and Android apps tell you when a new version is out.
 
@@ -71,7 +72,8 @@ Explore the full interactive website, live walkthrough player, and the list of s
 - **Share-ready by default:** videos are saved as H.264 + AAC MP4, and the Library shows what you actually have (for example `1080p · H.264 · Share-ready`).
 - **Share sheet:** send straight to WeChat, WhatsApp or Telegram, or convert a copy: *share-ready* (same resolution) or *smaller for chats* (up to 720p).
 - **Background downloads that survive:** one notification, automatic retry when the connection drops, and unfinished jobs come back if Android closes the app.
-- **Search tab:** search YouTube right inside Orbit.
+- **Ask Orbit sees what's in your photos:** "cat photos" or "food" just work. Recognition happens on the phone; pictures are never uploaded.
+- **Also on YouTube:** when nothing saved matches, Orbit searches YouTube right there.
 
 ---
 
@@ -86,7 +88,7 @@ Explore the full interactive website, live walkthrough player, and the list of s
 ## 🚀 Quick Start
 
 ### Windows
-1. Download **`Orbit-Setup.exe`** from the [latest Windows release](https://github.com/damsarachethiyaa-dev/orbit/releases/download/v1.0.28/Orbit-Setup.exe).
+1. Download **`Orbit-Setup.exe`** from the [latest Windows release](https://github.com/damsarachethiyaa-dev/orbit/releases/download/v1.0.35/Orbit-Setup.exe).
 2. Double-click it to install Orbit, then launch it.
 3. Paste any video or audio link (YouTube, TikTok, Instagram, X, Vimeo, Reddit, Twitch and more) and hit **Fetch**.
 4. Choose **Video** (4K, 1440p, 1080p, 720p) or **Audio** (MP3) and click **Download**.
