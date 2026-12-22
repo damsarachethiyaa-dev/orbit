@@ -14,9 +14,9 @@
   <br />
 
   <p>
-    <a href="https://github.com/damsarachethiyaa-dev/orbit/releases/download/v1.0.35/Orbit-Setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD_INSTALLER-.EXE_(V1.0.35)-00e676?style=for-the-badge&logo=windows&logoColor=white&labelColor=23272e" alt="Download Windows Installer" /></a>
+    <a href="https://github.com/damsarachethiyaa-dev/orbit/releases/download/v1.0.36/Orbit-Setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD_INSTALLER-.EXE_(V1.0.36)-00e676?style=for-the-badge&logo=windows&logoColor=white&labelColor=23272e" alt="Download Windows Installer" /></a>
     &nbsp;
-    <a href="https://github.com/damsarachethiyaa-dev/orbit/releases/latest/download/Orbit.apk"><img src="https://img.shields.io/badge/DOWNLOAD_ANDROID-.APK_(V1.0.35)-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=23272e" alt="Download Android APK" /></a>
+    <a href="https://github.com/damsarachethiyaa-dev/orbit/releases/latest/download/Orbit.apk"><img src="https://img.shields.io/badge/DOWNLOAD_ANDROID-.APK_(V1.0.36)-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=23272e" alt="Download Android APK" /></a>
     &nbsp;
     <a href="https://damsarachethiyaa-dev.github.io/orbit/"><img src="https://img.shields.io/badge/LIVE_SHOWCASE-INTERACTIVE_DEMO-7c4dff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=23272e" alt="Live Showcase" /></a>
   </p>
@@ -64,6 +64,7 @@ Explore the full interactive website, live walkthrough player, and the list of s
 - **📥 Parallel Multi-Download Queue:** Run several downloads at once with live speed (MB/s), elapsed time, and ETA countdowns.
 - **📁 One library, one design:** Windows and Android now share the same photo-style library, player, albums and vault.
 - **✨ Ask Orbit:** find old downloads in plain words: "biggest videos", "TikTok videos from November", "on this day". Works without an account or API key, on your own device.
+- **🎨 Photo editor:** crop, straighten, filters, drawing, text and redaction. Copy the text out of a picture, play slideshows, archive photos and free up space.
 - **🔒 Private by design:** No sign-ups, no accounts, no telemetry and no ads. Orbit only contacts the sites you download from and GitHub (to check for updates).
 - **🔄 Automatic updates:** Both the Windows and Android apps tell you when a new version is out.
 
@@ -88,7 +89,7 @@ Explore the full interactive website, live walkthrough player, and the list of s
 ## 🚀 Quick Start
 
 ### Windows
-1. Download **`Orbit-Setup.exe`** from the [latest Windows release](https://github.com/damsarachethiyaa-dev/orbit/releases/download/v1.0.35/Orbit-Setup.exe).
+1. Download **`Orbit-Setup.exe`** from the [latest Windows release](https://github.com/damsarachethiyaa-dev/orbit/releases/download/v1.0.36/Orbit-Setup.exe).
 2. Double-click it to install Orbit, then launch it.
 3. Paste any video or audio link (YouTube, TikTok, Instagram, X, Vimeo, Reddit, Twitch and more) and hit **Fetch**.
 4. Choose **Video** (4K, 1440p, 1080p, 720p) or **Audio** (MP3) and click **Download**.
