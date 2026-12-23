@@ -1,0 +1,27 @@
+# build output (the exe is published as a GitHub Release, not committed)
+dist/
+updates/
+build/
+*.spec
+.venv-build/
+
+# runtime files
+downloads/
+__pycache__/
+*.pyc
+*.log
+
+# Android build intermediates
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/app/*.jks
+
+# Temporary scratch & debug files
+scratch_*
+
+
+# Local APK build copy
+/Orbit.apk
