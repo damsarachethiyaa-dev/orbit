@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://damsarachethiyaa-dev.github.io/orbit/">
-    <img src="app-icon.svg" width="112" alt="Orbit App Icon" />
+    <img src="docs/app-icon.svg" width="112" alt="Orbit App Icon" />
   </a>
 
   # Orbit
@@ -38,7 +38,7 @@
   <br />
 
   <a href="https://damsarachethiyaa-dev.github.io/orbit/">
-    <img src="screenshots/app-preview.png" width="92%" alt="Orbit Windows Desktop App Showcase" />
+    <img src="docs/screenshots/app-preview.png" width="92%" alt="Orbit Windows Desktop App Showcase" />
   </a>
 
 </div>
@@ -82,7 +82,7 @@ Explore the full interactive website, live walkthrough player, and the list of s
 
 | Multi-Download Queue | Local Offline Library | Configurable Settings |
 |:---:|:---:|:---:|
-| <a href="https://damsarachethiyaa-dev.github.io/orbit/"><img src="screenshots/app-download.png" width="100%" alt="Download Queue" /></a> | <a href="https://damsarachethiyaa-dev.github.io/orbit/"><img src="screenshots/app-library.png" width="100%" alt="Media Library" /></a> | <a href="https://damsarachethiyaa-dev.github.io/orbit/"><img src="screenshots/app-settings.png" width="100%" alt="Settings" /></a> |
+| <a href="https://damsarachethiyaa-dev.github.io/orbit/"><img src="docs/screenshots/app-download.png" width="100%" alt="Download Queue" /></a> | <a href="https://damsarachethiyaa-dev.github.io/orbit/"><img src="docs/screenshots/app-library.png" width="100%" alt="Media Library" /></a> | <a href="https://damsarachethiyaa-dev.github.io/orbit/"><img src="docs/screenshots/app-settings.png" width="100%" alt="Settings" /></a> |
 
 ---
 
@@ -111,3 +111,53 @@ Orbit is made for saving media you own or have the right to download, for person
 <div align="center">
 <sub>This repository holds the website and the app downloads only.</sub>
 </div>
+
+---
+
+## 🛠️ Building from Source
+
+### Requirements
+- Python 3.11+
+- Windows 10 or 11 (64-bit) with Edge WebView2 Runtime
+
+### Setup & Run
+```powershell
+git clone https://github.com/damsarachethiyaa-dev/orbit.git
+cd orbit
+
+# Create virtual environment & install dependencies
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -r requirements.txt
+
+# Run Desktop Application
+python desktop.py
+```
+
+### Build Single Executable (.exe)
+```cmd
+build.bat
+```
+The output standalone binary will be generated at `dist\Orbit.exe`.
+
+---
+
+## 📂 Project Structure
+
+```text
+orbit/
+├── docs/                 # GitHub Pages website (https://damsarachethiyaa-dev.github.io/orbit/)
+│   ├── css/              # Editorial typography & dark monochrome design system
+│   ├── js/               # Lenis inertial scroll, glowing thread & motion physics
+│   ├── icons/            # 28+ official platform SVG brand marks
+│   ├── screenshots/      # High-resolution application screenshots
+│   └── index.html        # Main landing page
+├── static/               # Local website & embedded desktop assets
+├── app.py                # Flask backend with yt-dlp & FFmpeg pipeline
+├── desktop.py            # pywebview Windows desktop wrapper
+├── build.bat             # PyInstaller standalone .exe compilation script
+└── requirements.txt      # Python dependencies
+```
+
+---
+

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Only the folders Orbit actually shares from; never the whole app sandbox. -->
+    <external-path name="public_downloads" path="Download/Orbit/" />
+    <external-files-path name="app_downloads" path="Download/" />
+    <files-path name="vault" path="vault/" />
+    <external-cache-path name="update_external" path="update/" />
+    <cache-path name="convert" path="convert/" />
+</paths>
